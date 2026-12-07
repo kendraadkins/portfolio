@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kendra Adkins</title>
+<meta name="description" content="Kendra Adkins, security-focused software engineer. Computer Science at Marshall University, graduating December 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a recruiter skims it in 30 seconds, an engineer reads it for 3 minutes
+   IDEA a monitoring console: systems watched, scoped and audited, like the tools she builds
+   PICTURE 50 team environments from ShadowWatch as a live tile wall, a check sweeping across every 5s
+   COLOUR white ground, ink #0b0b10, signal green #00a862 band (close to Marshall green), mist #eafaf2, coral for a down tile; night #07130d
+   TYPE Space Grotesk 700 for names and titles + Inter for text
+   LAYOUT name across the top of a full-width green band, tile wall beneath, figure row; then experience, projects with flow diagrams, security, skills, contact */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#07130d);
+--ink:light-dark(#0b0b10,#e8f2ec);
+--soft:light-dark(#4a5450,#a9bab1);
+--green:#00a862;
+--band:light-dark(#00a862,#0c3a25);
+--bandink:light-dark(#05140c,#e8f2ec);
+--mist:light-dark(#eafaf2,#0f2219);
+--rule:light-dark(#d6e6dd,#1f3a2c);
+--tile:light-dark(#e9fff3,#134a31);
+--coral:#ff5a4e}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,46px);margin-bottom:28px}
+h3{font-size:22px;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--band);color:var(--bandink);border-bottom:1px solid color-mix(in srgb,var(--bandink) 18%,transparent)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:12px max(5vw,16px)}
+nav .me{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--bandink);color:var(--band);border-color:var(--bandink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+nav .btn{min-height:38px;padding:0 14px;font-size:14px}
+.hero{background:var(--band);color:var(--bandink);padding-top:clamp(32px,5vw,64px)}
+.hero h1{font-size:clamp(52px,9vw,112px);margin-bottom:18px}
+.lede{font-size:clamp(18px,2vw,21px);max-width:60ch;margin-bottom:22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.wall{background:color-mix(in srgb,var(--bandink) 92%,var(--band));color:var(--bg);border-radius:14px;padding:18px clamp(14px,2vw,24px) 16px}
+:root[data-theme=dark] .wall{background:#04100a;color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .wall{background:#04100a;color:var(--ink)}}
+.wallhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;font-size:14px;margin-bottom:14px}
+.wallhead b{font-family:"Space Grotesk",sans-serif;font-size:17px}
+.tiles{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:6px}
+.t{aspect-ratio:1;border-radius:5px;background:#174d33;position:relative;display:grid;place-items:center;font-size:10px;color:#8fe3b8;font-variant-numeric:tabular-nums}
+.t::after{content:"";position:absolute;inset:0;border-radius:5px;background:#5dffae;opacity:0;animation:ping 5s linear infinite;animation-delay:calc(var(--i) * 0.1s)}
+.t.down{background:#5a1d1a;color:#ffb3ad}
+.t.down::after{background:var(--coral)}
+@keyframes ping{0%{opacity:.85}12%{opacity:0}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.t::after{animation:none}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin-top:12px;opacity:.85}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:18px;margin-top:30px;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--bandink) 30%,transparent)}
+.figs b{display:block;font:700 clamp(30px,3.4vw,40px)/1 "Space Grotesk",sans-serif;margin-bottom:6px;white-space:nowrap}
+.figs span{font-size:14px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:var(--mist)}
+.about p{font-size:17px}
+.jobs{border-top:2px solid var(--ink)}
+.job{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.when{font-weight:600;color:var(--soft);white-space:nowrap;font-size:15px}
+.org{color:var(--soft);margin:4px 0 10px;font-size:15px}
+ul{margin:0;padding-left:1.15em}
+li{margin-bottom:6px;max-width:72ch}
+.alt{background:var(--mist)}
+.proj{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding:30px 0;border-top:1px solid var(--rule);align-items:stretch}
+.proj:first-of-type{border-top:2px solid var(--ink)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.meta span{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--rule);white-space:nowrap}
+.role{font-size:15px;color:var(--soft);margin-top:6px}
+.flow{background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:0}
+.flow .cap{font-size:13px;color:var(--soft);margin-bottom:10px}
+.step{border:1.5px solid var(--ink);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:500;background:var(--bg)}
+.step.key{background:var(--green);border-color:var(--green);color:#05140c}
+.step small{display:block;font-weight:400;color:inherit;opacity:.8;font-size:13px}
+.arrow{width:2px;height:16px;background:var(--ink);margin-left:22px;position:relative}
+.arrow::after{content:"";position:absolute;left:-4px;bottom:-2px;border:5px solid transparent;border-top:6px solid var(--ink)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.more{margin-top:26px;padding-top:20px;border-top:1px solid var(--rule)}
+.sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.card{border:1px solid var(--rule);border-radius:12px;padding:22px}
+.rank{margin:14px 0 4px}
+.rank .lab{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.rank .lab b{white-space:nowrap}
+.bar{height:12px;border-radius:6px;background:var(--mist);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--green);border-radius:6px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:24px 36px}
+.skills h3{font-size:18px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:14px;padding:4px 11px;border-radius:6px;background:var(--mist)}
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.creds h3{font-size:18px;margin-bottom:8px}
+.contact{background:var(--band);color:var(--bandink)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+.contact h2{margin-bottom:14px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:16px}
+.contact dt{font-weight:600}
+.contact dd{margin:0;overflow-wrap:anywhere}
+footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft)}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(10,minmax(0,1fr))}.t{font-size:11px}}
+@media(max-width:760px){.proj,.sec,.creds,.contact .wrap{grid-template-columns:minmax(0,1fr)}.about{grid-template-columns:minmax(0,9em) minmax(0,1fr)}}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)}.about{grid-template-columns:minmax(0,1fr)}.photo{max-width:10em}nav .links{display:none}.split{grid-template-columns:minmax(0,1fr)}}
+.life{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.life figure{margin:0}
+.life img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--mist)}
+.life figcaption{padding-top:14px}
+.life h3{margin-bottom:8px}
+.life p{margin:0}
+@media(max-width:600px){.life{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="#top">Kendra Adkins</a>
+  <span class="links" style="display:contents">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#security">Security</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.linkedin.com/in/kendra-adkins-1556ab170/" target="_blank" rel="noopener">LinkedIn</a>
+  </span>
+  <a class="btn" href="Kendra_Adkins_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <h1>Kendra Adkins</h1>
+  <p class="lede">Security-focused software engineer. I build tools that keep systems watched, scoped and audited. Computer Science at Marshall University, graduating December 2026.</p>
+  <div class="cta">
+    <a class="btn solid" href="mailto:kendra.adkins01@gmail.com">Email me</a>
+    <a class="btn" href="Kendra_Adkins_Resume.pdf" target="_blank" rel="noopener">Download résumé (PDF)</a>
+    <a class="btn" href="https://www.linkedin.com/in/kendra-adkins-1556ab170/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <figure class="wall" aria-label="Illustration of 50 team environments being health-checked">
+    <div class="wallhead"><b>ShadowWatch, VICEROY National Cyber Competition</b><span>50 team environments · checked every 5 s</span></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="legend"><span><i style="background:#174d33"></i>Up</span><span><i style="background:#5dffae"></i>Health check</span><span><i style="background:var(--coral)"></i>Down</span><span>Illustration of the console and scorer I helped build</span></div>
+  </figure>
+  <div class="figs">
+    <div><b>50</b><span>team environments monitored live at ShadowWatch</span></div>
+    <div><b>Top 2.5%</b><span>National Cyber League preseason, 181st of 7,295</span></div>
+    <div><b>80%</b><span>faster CI health checks at Twenty Technologies</span></div>
+    <div><b>3.70</b><span>GPA, B.S. Computer Science, minor in MIS</span></div>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap about">
+  <img class="photo" src="headshot.jpg" width="800" height="1000" alt="Kendra Adkins">
+  <div>
+    <h2>About</h2>
+    <p>I'm a Computer Science senior at Marshall University with a minor in Management Information Systems. My work sits where software meets security: role-based access that the server enforces, credentials that never reach the client, and an audit log for every action that matters.</p>
+    <p>At Marshall's Institute for Cyber Security I co-built the console staff used to watch all 50 teams during ShadowWatch, and prototyped a Go scoring service for CTFd. Before that I interned as a software engineer at Twenty Technologies, defended simulated infrastructure at NATO's Locked Shields, and presented adversarial-ML research at WV Undergraduate Research Day.</p>
+    <p>I'm looking for full-time software engineering and security engineering roles starting in 2027.</p>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <div class="job"><div class="when">Sep 2026 – present</div><div>
+      <h3>Cybersecurity Student Assistant</h3>
+      <div class="org">Marshall University Institute for Cyber Security · Huntington, WV</div>
+      <ul>
+        <li>Co-built a Proxmox monitoring and management console (Python, Proxmox API) with server-enforced admin and viewer roles, token-based API authentication kept off the client, and an audit log of every admin action. Staff ran it live at ShadowWatch to monitor all 50 teams' environments.</li>
+        <li>Evaluated CTFd for custom scoring, then prototyped a Go service that checks each team's VM every 5 seconds and posts uptime points to CTFd's Awards API for a live scoreboard.</li>
+        <li>Selected to present to high school students and lead a hands-on capture-the-flag at Cyber Experience Day.</li>
+      </ul></div></div>
+    <div class="job"><div class="when">Jun – Aug 2026</div><div>
+      <h3>Software Engineering Intern</h3>
+      <div class="org">Twenty Technologies · Arlington, VA</div>
+      <ul>
+        <li>Deployed and managed an application on cloud infrastructure with security measures and user access controls to improve security and scalability.</li>
+        <li>Streamlined the repository's CI/CD pipeline and cut pipeline health-check runtime by 80%.</li>
+        <li>Built an internal research tool using agentic AI that cut team workflow time by 50%.</li>
+      </ul></div></div>
+    <div class="job"><div class="when">Jan – Apr 2025</div><div>
+      <h3>Research Assistant and Teaching Assistant</h3>
+      <div class="org">Marshall University</div>
+      <ul>
+        <li>Designed instructor-facing AI workflow features and Figma wireframes for Blackboard with faculty.</li>
+        <li>Helped students debug and gave technical guidance as a teaching assistant.</li>
+      </ul></div></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="proj"><div>
+    <h3>Proxmox monitoring console</h3>
+    <div class="role">Co-builder · Institute for Cyber Security · Fall 2026</div>
+    <div class="meta"><span>Python</span><span>Proxmox API</span><span>RBAC</span><span>Audit logging</span></div>
+    <p>Competition staff needed one place to watch and manage every team's virtual machines during a national event, without handing out Proxmox credentials. We built a web console where the server, not the browser, decides who can do what.</p>
+    <ul><li>Admin and viewer roles enforced on the server for every request.</li><li>Proxmox API tokens stay server-side and never reach the client.</li><li>Every admin action is written to an audit log.</li><li>Used live at ShadowWatch across all 50 team environments.</li></ul>
+  </div><div class="flow"><div class="cap">How a request moves</div>
+    <div class="step">Staff browser<small>admin or viewer session</small></div><div class="arrow"></div>
+    <div class="step key">Console server<small>role check, token held here</small></div><div class="arrow"></div>
+    <div class="split"><div class="step">Proxmox API<small>50 team environments</small></div><div class="step">Audit log<small>every admin action</small></div></div>
+  </div></article>
+
+  <article class="proj"><div>
+    <h3>Uptime scorer for CTFd</h3>
+    <div class="role">Prototype · Institute for Cyber Security · Fall 2026</div>
+    <div class="meta"><span>Go</span><span>CTFd Awards API</span><span>Health checks</span></div>
+    <p>CTFd scores flags well but has no built-in way to reward teams for keeping services up. After evaluating its custom-scoring options, I prototyped a small Go service that does it from the outside.</p>
+    <ul><li>Checks every team's VM every 5 seconds.</li><li>Posts uptime points through CTFd's Awards API.</li><li>Feeds a live scoreboard without modifying CTFd itself.</li></ul>
+  </div><div class="flow"><div class="cap">Every 5 seconds</div>
+    <div class="step">Team VMs<small>one target per team</small></div><div class="arrow"></div>
+    <div class="step key">Go checker<small>concurrent health checks</small></div><div class="arrow"></div>
+    <div class="step">CTFd Awards API<small>uptime points</small></div><div class="arrow"></div>
+    <div class="step">Live scoreboard</div>
+  </div></article>
+
+  <article class="proj"><div>
+    <h3>Network Twin Tool</h3>
+    <div class="role">Safety and Privacy Engineer · team of 3 · Fall 2026 – present (in progress)</div>
+    <div class="meta"><span>Go</span><span>CryptoPAn</span><span>HMAC</span><span>Scope enforcement</span></div>
+    <p>A tool that builds a digital twin of a client network. My part is making sure it can never touch what it shouldn't and never leaks what it collects.</p>
+    <ul><li>Designing scope enforcement so no probe or scan can reach out-of-scope systems.</li><li>A full action log audits every probe, query and credential use.</li><li>Client data is sanitized with prefix-preserving IP pseudonymization (CryptoPAn) and HMAC-based hostname and username mapping, so the network's structure survives but identities don't.</li></ul>
+  </div><div class="flow"><div class="cap">Two safety layers</div>
+    <div class="step">Probe or scan request</div><div class="arrow"></div>
+    <div class="step key">Scope gate<small>out-of-scope targets blocked, all actions logged</small></div><div class="arrow"></div>
+    <div class="step">Raw network data</div><div class="arrow"></div>
+    <div class="step key">Sanitizer<small>CryptoPAn IPs · HMAC hostnames and usernames</small></div><div class="arrow"></div>
+    <div class="step">Anonymized twin<small>same structure, no client identities</small></div>
+  </div></article>
+
+  <article class="proj"><div>
+    <h3>StudyPath, ACT study planner</h3>
+    <div class="role">Project Manager and Front-End Lead · 4-person capstone · Fall 2026</div>
+    <div class="meta"><span>Django</span><span>PostgreSQL</span><span>Stripe</span><span>Gemini API</span></div>
+    <p>A web app that builds a personal ACT study plan, with a paid tier and an AI study assistant.</p>
+    <ul><li>Ran the team through milestones and Gantt-tracked tasks, keeping the back end (plan algorithm, billing, AI chat) in step with the front end.</li><li>Integrated a Stripe test-mode paywall and a Gemini-powered study assistant through GitHub pull requests.</li><li>Co-led front-end design.</li></ul>
+  </div><div class="flow"><div class="cap">App structure</div>
+    <div class="step">Student</div><div class="arrow"></div>
+    <div class="step key">Django app<small>front end I co-led</small></div><div class="arrow"></div>
+    <div class="split"><div class="step">Plan algorithm</div><div class="step">Stripe paywall<small>test mode</small></div><div class="step">Gemini assistant</div><div class="step">PostgreSQL</div></div>
+  </div></article>
+
+  <article class="proj"><div>
+    <h3>Herd Portal, patient portal</h3>
+    <div class="role">Developer · 6-person team · Spring 2026</div>
+    <div class="meta"><span>Django</span><span>React</span><span>REST</span><span>MySQL</span><span>UML</span></div>
+    <p>A multi-role patient portal built across four sprints with HIPAA-style data handling.</p>
+    <ul><li>Secure authentication, scheduling, messaging and billing across 4 core modules with role-based access control.</li><li>Wrote the Software Requirements Specification and turned it into UML architecture diagrams.</li><li>Managed the team's Git workflow, branches and merge conflicts.</li></ul>
+  </div><div class="flow"><div class="cap">Four roles, one access layer</div>
+    <div class="step">4 user roles<small>each sees only its own modules</small></div><div class="arrow"></div>
+    <div class="step">React front end</div><div class="arrow"></div>
+    <div class="step key">Django REST API<small>role-based access control</small></div><div class="arrow"></div>
+    <div class="step">MySQL</div>
+  </div></article>
+
+  <article class="proj"><div>
+    <h3>Robustness reprogramming for neural networks</h3>
+    <div class="role">Undergraduate research · Fall 2025</div>
+    <div class="meta"><span>Python</span><span>PyTorch</span><span>Adversarial ML</span></div>
+    <p>Research on making trained models harder to fool, extending the robustness-reprogramming work of Hou et al. (2024).</p>
+    <ul><li>Extended the reference implementations with a modular, object-oriented design.</li><li>Experiments showed a 15–30% improvement in robustness across the evaluated models.</li><li>Presented as a research poster at WV Undergraduate Research Day.</li></ul>
+  </div><div class="flow"><div class="cap">Result</div>
+    <div class="step">Trained models</div><div class="arrow"></div>
+    <div class="step key">Robustness reprogramming<small>extends Hou et al. (2024)</small></div><div class="arrow"></div>
+    <div class="step">15–30% more robust<small>across evaluated models</small></div>
+  </div></article>
+
+  <div class="more"><h3>Also</h3><p style="margin-top:8px"><b>Traffic routing simulation (Spring 2024).</b> A hybrid Bellman-Ford and particle swarm optimization model over 18 real campus locations: up to 16.88% better routing in emergency scenarios and 2.79% less overall congestion.</p></div>
+</div></section>
+
+<section class="band" id="security"><div class="wrap">
+  <h2>Security exercises and competitions</h2>
+  <div class="sec">
+    <div class="card">
+      <h3>NATO Locked Shields</h3>
+      <div class="role">Fusion Analyst · April 2026</div>
+      <p style="margin-top:12px">Defended simulated critical infrastructure in an international, team-based cyber defense exercise. Pulled information together across sources to support operational decisions and worked with cross-disciplinary international teams to respond to realistic threat scenarios.</p>
+    </div>
+    <div class="card">
+      <h3>National Cyber League</h3>
+      <div class="role">Competitor · Spring 2026 · cryptography, network analysis, web exploitation</div>
+      <div class="rank"><div class="lab"><span>Preseason, 181st of 7,295</span><b>Top 2.5%</b></div><div class="bar"><i style="width:97.5%"></i></div></div>
+      <div class="rank"><div class="lab"><span>Spring Game, 528th of 7,011</span><b>Top 7.5%</b></div><div class="bar"><i style="width:92.5%"></i></div></div>
+      <p style="margin-top:12px;font-size:14px;color:var(--soft)">Bars show the share of competitors ranked below me.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skillgrid"></div>
+</div></section>
+
+<section class="band"><div class="wrap creds">
+  <div><h3>Education</h3><p><b>Marshall University</b>, Huntington, WV<br>B.S. Computer Science, minor in Management Information Systems<br>Graduating December 2026 · GPA 3.70</p></div>
+  <div><h3>Certification and honors</h3><p><b>AWS Certified Cloud Practitioner</b> (CLF-C02), July 2026<br>President's List, Fall 2024<br>Dean's List, six semesters (Fall 2023 – Spring 2026)</p></div>
+  <div><h3>Activities</h3><p>Women in Cyber · Women in Technology<br>Marshall University Marching Thunder, 2023 – 2025; Social Media Lead 2025<br>Marshall University Pep Band</p></div>
+</div></section>
+
+<section class="band alt" id="beyond"><div class="wrap">
+  <h2>Beyond the code</h2>
+  <div class="life">
+    <figure><img src="travel.jpg" width="825" height="1100" loading="lazy" style="object-position:50% 58%" alt="Kendra standing beside the Nyhavn canal in Copenhagen, with colorful harbor houses and wooden boats behind her">
+      <figcaption><h3>Exploring new places</h3><p>I love to travel and explore somewhere new. This summer I spent time in Copenhagen and Stockholm, including plenty of wandering along Nyhavn.</p></figcaption></figure>
+    <figure><img src="research.jpg" width="825" height="1100" loading="lazy" style="object-position:50% 42%" alt="Kendra standing next to her research poster, Extending Robustness Reprogramming to Medical Imaging and Generative Models">
+      <figcaption><h3>Presenting research</h3><p>Talking about research is one of my favorite parts of doing it. I was happy to be selected for WV Undergraduate Research Day at the Capitol to present our poster on extending robustness reprogramming to medical imaging and generative models. Back in spring 2025 I presented our traffic routing research at Marshall's INSPIRE symposium.</p></figcaption></figure>
+    <figure><img src="band.jpg" width="778" height="830" loading="lazy" style="object-position:50% 30%" alt="Kendra in her green and white Marshall marching band uniform, holding a clarinet and smiling in the stands">
+      <figcaption><h3>Marching Thunder</h3><p>Most of my favorite college memories come from three years playing clarinet in the Marshall University Marching Thunder, including trips with the band to Florida and Texas.</p></figcaption></figure>
+    <figure><img src="cyber.jpg" width="1100" height="761" loading="lazy" alt="Kendra with six other students in front of a Marshall Institute for Cyber Security screen">
+      <figcaption><h3>Showing up on campus</h3><p>I try to stay involved on campus, especially with Marshall's Institute for Cyber Security. I volunteer at events like the Cyber Safety Summit, and I was picked to lead high schoolers through a capture-the-flag at Cyber Experience Day.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div><h2>Let's talk</h2><p class="lede" style="margin-bottom:20px">I'm graduating in December 2026 and open to software and security engineering roles.</p>
+    <div class="cta" style="margin:0"><a class="btn solid" href="mailto:kendra.adkins01@gmail.com">Email me</a><a class="btn" href="Kendra_Adkins_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a><a class="btn" href="https://www.linkedin.com/in/kendra-adkins-1556ab170/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+  <dl><dt>Email</dt><dd>kendra.adkins01@gmail.com</dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kendra-adkins-1556ab170/" target="_blank" rel="noopener">linkedin.com/in/kendra-adkins-1556ab170</a></dd><dt>Location</dt><dd>Huntington, WV</dd></dl>
+</div></section>
+<footer><div class="wrap">© 2026 Kendra Adkins</div></footer>
+
+<script>
+{
+  const tiles = document.getElementById('tiles');
+  const down = new Set([17, 38]);
+  tiles.innerHTML = Array.from({length: 50}, (_, k) => {
+    const n = String(k + 1).padStart(2, '0');
+    return `<div class="t${down.has(k + 1) ? ' down' : ''}" style="--i:${k}" title="Team ${n}">${n}</div>`;
+  }).join('');
+  const skills = [
+    ['Security', ['Network security', 'Applied cryptography (HMAC, IP pseudonymization)', 'Access control', 'Audit logging', 'Zero Trust Architecture', 'Splunk', 'CTFd']],
+    ['Languages', ['Python', 'Go', 'C++', 'Java', 'SQL', 'JavaScript', 'TypeScript', 'HTML']],
+    ['Systems and cloud', ['Linux', 'Proxmox VE', 'VMware', 'Docker', 'Git', 'REST APIs', 'AWS IAM', 'AWS VPC', 'AWS EC2', 'AWS S3']],
+    ['Frameworks and databases', ['Django', 'React', 'Node.js', 'PostgreSQL', 'MySQL', 'Neo4j']],
+    ['AI and ML', ['PyTorch', 'LLMs', 'Adversarial ML']]
+  ];
+  document.getElementById('skillgrid').innerHTML = skills.map(([h, xs]) =>
+    `<div><h3>${h}</h3><div class="chips">${xs.map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
