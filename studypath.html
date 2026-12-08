@@ -138,6 +138,8 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft)}
 .wf.wide .ph{aspect-ratio:16/10}
 .wf img{width:100%;border:1px solid var(--rule);border-radius:12px;display:block;background:#fff}
 .wf figcaption{font-size:14px;margin-top:8px}.wf figcaption b{display:block;font-size:15px}
+.hero-shot{margin:0 0 28px}.hero-shot img{width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--rule)}
+.wf.phones{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}.wf img{height:auto}
 .notes ul{max-width:68ch}
 </style>
 </head>
@@ -162,17 +164,19 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft)}
 
 <section class="band"><div class="wrap">
   <h2>Wireframes</h2>
-  <div class="wf wide">
-    <figure data-src="wireframes/studypath-1.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Sign-up and onboarding</b></figcaption></figure>
-    <figure data-src="wireframes/studypath-2.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Personal study plan</b></figcaption></figure>
-    <figure data-src="wireframes/studypath-3.png"><div class="ph">Wireframe coming soon</div><figcaption><b>AI study assistant</b></figcaption></figure>
-    <figure data-src="wireframes/studypath-4.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Upgrade (Stripe paywall)</b></figcaption></figure>
+  <figure class="hero-shot"><img src="wireframes/studypath-overview.png" alt="StudyPath wireframes: login, dashboard, study plan and practice screens" width="2132" height="1145"></figure>
+  <div class="wf phones">
+    <figure><img src="wireframes/studypath-1.png" alt="Welcome and login wireframe" loading="lazy" width="860" height="1864"><figcaption><b>Welcome and login</b>Dewey, the study-buddy mascot, greets returning students with a simple email login.</figcaption></figure>
+    <figure><img src="wireframes/studypath-2.png" alt="Choose your exam wireframe" loading="lazy" width="860" height="1864"><figcaption><b>Choose your exam</b>Step 1 of setup: pick an exam to study for, with ACT as the starting point.</figcaption></figure>
+    <figure><img src="wireframes/studypath-3.png" alt="Dashboard and study path wireframe" loading="lazy" width="860" height="1864"><figcaption><b>Dashboard and study path</b>This week’s progress, a quick daily log, and a step-by-step path of sessions that unlock in order.</figcaption></figure>
+    <figure><img src="wireframes/studypath-4.png" alt="Weekly study plan wireframe" loading="lazy" width="860" height="1864"><figcaption><b>Weekly study plan</b>Exam date, weekly study time and target score up top, then each week’s sessions and timed tests.</figcaption></figure>
+    <figure><img src="wireframes/studypath-5.png" alt="Practice drills wireframe" loading="lazy" width="860" height="1864"><figcaption><b>Practice drills</b>Weekly study time, a recommended drill from the weakest diagnostic area, and drills by section.</figcaption></figure>
   </div>
 </div></section>
 
 <section class="band alt notes"><div class="wrap">
   <h2>Design notes</h2>
-  <ul><li>Ran milestones and Gantt-tracked tasks so the plan algorithm, billing and AI chat stayed in step with the front end.</li><li>Stripe in test mode for the paid tier, and a Gemini-powered study assistant, both merged through GitHub pull requests.</li><li>Co-led the front-end design shown in these wireframes.</li></ul>
+  <ul><li>Ran milestones and Gantt-tracked tasks so the plan algorithm, billing and AI chat stayed in step with the front end.</li><li>Stripe in test mode for the paid tier, and a Gemini-powered study assistant, both merged through GitHub pull requests.</li><li>Co-led the front-end design shown in these wireframes: a friendly mascot, a game-like path of sessions, and a plan that adapts to the student’s weakest areas.</li></ul>
   <p style="margin-top:20px"><a class="btn" href="index.html#projects">← Back to all projects</a></p>
 </div></section>
 
