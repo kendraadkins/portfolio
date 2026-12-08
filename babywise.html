@@ -138,6 +138,8 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft)}
 .wf.wide .ph{aspect-ratio:16/10}
 .wf img{width:100%;border:1px solid var(--rule);border-radius:12px;display:block;background:#fff}
 .wf figcaption{font-size:14px;margin-top:8px}.wf figcaption b{display:block;font-size:15px}
+.hero-shot{margin:0 0 28px}.hero-shot img{width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--rule)}
+.wf.phones{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}.wf img{height:auto}
 .notes ul{max-width:68ch}
 </style>
 </head>
@@ -162,11 +164,14 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft)}
 
 <section class="band"><div class="wrap">
   <h2>Wireframes</h2>
-  <div class="wf">
-    <figure data-src="wireframes/babywise-1.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Sorting items</b></figcaption></figure>
-    <figure data-src="wireframes/babywise-2.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Cheaper and secondhand options</b></figcaption></figure>
-    <figure data-src="wireframes/babywise-3.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Budget total</b></figcaption></figure>
-    <figure data-src="wireframes/babywise-4.png"><div class="ph">Wireframe coming soon</div><figcaption><b>Saved lists</b></figcaption></figure>
+  <figure class="hero-shot"><img src="wireframes/babywise-overview.png" alt="All six Babywise wireframe screens side by side" width="2000" height="705"></figure>
+  <div class="wf phones">
+    <figure><img src="wireframes/babywise-1.png" alt="Welcome and sign-in wireframe" loading="lazy" width="585" height="1266"><figcaption><b>Welcome and sign-in</b>Bird mascot, tagline, sign in with Google or Apple, or browse without an account.</figcaption></figure>
+    <figure><img src="wireframes/babywise-2.png" alt="Quick setup wireframe" loading="lazy" width="585" height="1266"><figcaption><b>Quick setup</b>Due date, budget, where baby sleeps and hand-me-downs, to build a personal list.</figcaption></figure>
+    <figure><img src="wireframes/babywise-3.png" alt="Checklist (home) wireframe" loading="lazy" width="585" height="1266"><figcaption><b>Checklist (home)</b>Progress bar, filters, must-haves vs nice-to-haves with popular vs cheaper prices.</figcaption></figure>
+    <figure><img src="wireframes/babywise-4.png" alt="Item detail: compare wireframe" loading="lazy" width="585" height="1266"><figcaption><b>Item detail: compare</b>A popular pick, a cheaper dupe and a secondhand option side by side, with the savings.</figcaption></figure>
+    <figure><img src="wireframes/babywise-5.png" alt="Budget wireframe" loading="lazy" width="585" height="1266"><figcaption><b>Budget</b>Money left over, cheaper-vs-popular toggle, totals by category, biggest savings from dupes.</figcaption></figure>
+    <figure><img src="wireframes/babywise-6.png" alt="Profile (Me tab) wireframe" loading="lazy" width="585" height="1266"><figcaption><b>Profile (Me tab)</b>Due date, total saved, items checked off, reminders and account settings.</figcaption></figure>
   </div>
 </div></section>
 
