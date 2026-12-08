@@ -103,6 +103,7 @@ li{margin-bottom:6px;max-width:72ch}
 .arrow{width:2px;height:16px;background:var(--ink);margin-left:22px;position:relative}
 .arrow::after{content:"";position:absolute;left:-4px;bottom:-2px;border:5px solid transparent;border-top:6px solid var(--ink)}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.shot{margin-top:14px;border:1.5px dashed var(--soft);border-radius:8px;padding:18px 12px;text-align:center;font-size:13px;color:var(--soft)}
 .more{margin-top:26px;padding-top:20px;border-top:1px solid var(--rule)}
 .sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 .card{border:1px solid var(--rule);border-radius:12px;padding:22px}
@@ -250,6 +251,21 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--soft)}
     <div class="step">Raw network data</div><div class="arrow"></div>
     <div class="step key">Sanitizer<small>CryptoPAn IPs · HMAC hostnames and usernames</small></div><div class="arrow"></div>
     <div class="step">Anonymized twin<small>same structure, no client identities</small></div>
+  </div></article>
+
+  <article class="proj"><div>
+    <h3>Babywise, baby-gear planner</h3>
+    <div class="role">Personal project · iPhone app · in progress</div>
+    <div class="meta"><span>Expo</span><span>React Native</span><span>TypeScript</span><span>Supabase</span><span>Google sign-in</span></div>
+    <p>New parents get handed endless baby-gear lists with no sense of what actually matters or what it all costs. Babywise is an iPhone app that sorts the noise into a plan they can afford.</p>
+    <ul><li>Sorts baby items into must-have, nice-to-have and skip.</li><li>Shows cheaper dupes and secondhand options next to each item.</li><li>Totals the budget as the list changes.</li><li>Google sign-in and saved lists through Supabase.</li></ul>
+    <p><b>Design choices.</b> Three buckets instead of a long ranked list, so a tired parent can decide quickly. Cheaper and secondhand options sit right beside each item rather than on a separate screen, so saving money is the default path. I chose Expo and React Native with TypeScript to move fast on iPhone with type safety, and Supabase to handle sign-in and storage without running my own server.</p>
+  </div><div class="flow"><div class="cap">How a list comes together</div>
+    <div class="step">Parent signs in<small>Google sign-in via Supabase</small></div><div class="arrow"></div>
+    <div class="step key">Sort each item<small>must-have · nice-to-have · skip</small></div><div class="arrow"></div>
+    <div class="step">Compare options<small>cheaper dupes and secondhand</small></div><div class="arrow"></div>
+    <div class="step">Budget total<small>list saved to Supabase</small></div>
+    <div class="shot">Wireframes coming soon</div>
   </div></article>
 
   <article class="proj"><div>
